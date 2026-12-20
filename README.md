@@ -7,7 +7,7 @@ OOPS with Java AAT project, BMS College of Engineering, Department of CSE.
 
 ## Contents
 - `LibraryManagementSystem/`: the Java project (Maven). See its README for how to build and run.
-- `Library Management System - Java AAT Report.docx` / `.pdf`: the project report.
+- `Library Management System - Java AAT Report.pdf`: the project report.
 
 ## Quick start
 Requires JDK 17+, Maven and MongoDB running on `localhost:27017`.
