@@ -14,3 +14,9 @@ builds the jar if it's missing, and opens the app.
 
 Or open the folder in IntelliJ / Eclipse as a Maven project and run `library.Main`.
 The database `library_db` and its collections (books, members, transactions) are created automatically on first use.
+
+To load sample data (25 books, 14 members, 27 transactions, some overdue), run:
+
+    mongosh mongodb://localhost:27017/library_db sample-data.js
+
+It is safe to run more than once; existing records are not changed.
